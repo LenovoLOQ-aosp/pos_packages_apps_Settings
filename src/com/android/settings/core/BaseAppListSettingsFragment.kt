@@ -52,9 +52,9 @@ abstract class BaseAppListSettingsFragment : Fragment(R.layout.app_list_layout) 
     }
     private var searchText = ""
 
-    val excludeSystemApps = true
-    val restartPackageOnChange = true
-    val appFilter: (LauncherActivityInfo) -> Boolean = { true }
+    open val excludeSystemApps = true
+    open val restartPackageOnChange = true
+    open val appFilter: (LauncherActivityInfo) -> Boolean = { true }
 
     @StringRes
     abstract fun getTitleResId(): Int
@@ -164,6 +164,11 @@ abstract class BaseAppListSettingsFragment : Fragment(R.layout.app_list_layout) 
                 adapter.submitList(list)
             }
         }
+    }
+
+    /** Reloads the app list, for example after returning from an App Lock authentication flow. */
+    protected fun reload() {
+        refreshList()
     }
 
     private fun LauncherActivityInfo.toAppInfo() =

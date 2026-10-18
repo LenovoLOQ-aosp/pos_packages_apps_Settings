@@ -60,6 +60,14 @@
             android:title="@string/security_settings_biometric_preference_title"
             android:summary="@string/summary_placeholder"
             settings:keywords="@string/keywords_biometric_settings" />
+
+        <Preference
+            android:key="app_lock"
+            android:title="@string/app_lock_title"
+            android:summary="@string/app_lock_summary"
+            android:fragment="com.android.settings.security.applock.AppLockSettings"
+            settings:controller="com.android.settings.security.applock.AppLockPreferenceController"
+            settings:keywords="@string/keywords_app_lock" />
     </PreferenceCategory>
 
     <Preference

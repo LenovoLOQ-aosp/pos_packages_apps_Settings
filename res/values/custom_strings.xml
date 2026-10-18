@@ -509,4 +509,9 @@
     <string name="hide_developer_status_title">Hide developer status</string>
     <string name="hide_developer_status_summary">Hide developer status from apps</string>
 
+    <!-- App lock -->
+    <string name="app_lock_title">App lock</string>
+    <string name="app_lock_summary">Require authentication to open selected apps</string>
+    <string name="keywords_app_lock">app lock, lock apps, app protection</string>
+
 </resources>
